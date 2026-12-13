@@ -203,7 +203,7 @@ h1 {
   position: relative;
   display: grid;
   place-items: center;
-  width: clamp(4rem, 14vw, 8rem);
+  width: clamp(4.5rem, 16vw, 9.5rem);
   aspect-ratio: 1;
   overflow: hidden;
   border: 1px solid var(--rule);
@@ -213,12 +213,21 @@ h1 {
   color: var(--secondary);
   font: clamp(1.7rem, 4vw, 3.6rem)/1 var(--serif);
 }
-.portrait img {
+.portrait::before {
+  content: "";
   position: absolute;
   inset: 0;
+  background: var(--portrait-photo) center / cover no-repeat;
+  filter: blur(7px);
+  transform: scale(1.1);
+}
+.portrait img {
+  position: absolute;
+  inset: 6% 0 auto;
   width: 100%;
-  height: 100%;
+  height: 88%;
   object-fit: cover;
+  mask-image: linear-gradient(to bottom, transparent, #000 6%, #000 94%, transparent);
 }
 
 .section { padding-block: clamp(1.7rem, 4vw, 3.5rem); border-top: 1px solid var(--rule); }
