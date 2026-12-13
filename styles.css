@@ -203,7 +203,7 @@ h1 {
   position: relative;
   display: grid;
   place-items: center;
-  width: clamp(4.5rem, 16vw, 9.5rem);
+  width: clamp(4rem, 14vw, 8rem);
   aspect-ratio: 1;
   overflow: hidden;
   border: 1px solid var(--rule);
